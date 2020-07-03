@@ -1,6 +1,6 @@
 # GUI User Guide
 
-The tool has a tab for each data type (tabular, DICOM) and usage of the GUI is straight forward procedure.
+The tool has a tab for each data type (tabular, DICOM) and usage of the GUI is a straightforward procedure.
 
 ## Tabular Tab
 
