@@ -1,0 +1,1 @@
+# MIP "Frictionless data" table-schema
