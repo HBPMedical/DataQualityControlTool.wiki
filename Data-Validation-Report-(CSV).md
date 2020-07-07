@@ -49,6 +49,6 @@ Number of rows with constrain violation: *how many rows contain a value that vio
 
 Number of rows with datatype violation:
 
-Data Cleansing applied?:
+Data Cleansing applied? 
 
 
