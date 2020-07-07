@@ -1,12 +1,13 @@
 # Data Validation Report (CSV)
 
-The Data Validation report has 2 major Sections:
+The Data Validation report has 2 major report types:
 
- 1) Section with dataset's overall statistics and rows percentages about data completion and validation.
- 2) Report for each dateset column
+ 1) Report with dataset's overall statistics and rows percentages about data completion and validation.
+ 2) Report for each dateset column with statistics about the values, validation results and suggestions for correcting the invalid data.
 
-The Report is 
+If **Data Cleaning** has been performed, then both reports are slightly different from the originals containing information about the 
 
+Here are the templates of those 2 types of reports with explanations for each subsection
 ## Dataset's Report
 
 ### Section with dataset's overall statistics
