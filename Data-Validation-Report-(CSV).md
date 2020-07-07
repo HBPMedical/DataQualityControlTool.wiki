@@ -35,7 +35,7 @@ Rows Data Validation Overall Statistics
 *Table with distribution of number of rows against number of filled -with valid data- columns per row*
 
 ## Column's Report
-Table
+### Table with basic information about the column
 
 Type: *Text/Integer/Numerical/Nominal/Date*
 
@@ -45,10 +45,12 @@ Number of rows with data: *how many filled values the column has*
 
 Completion percentage: *The % ration of (filled values/column size)*
 
-Number of rows with constrain violation: *how many rows contain a value that violates a specified value restriction like min, max, enum etc.*
+Number of rows with constrain violation: *how many rows contain a value that violates a specified value restriction (like min, max, enum etc) which is described in the dateset schema*
 
-Number of rows with datatype violation:
+Number of rows with datatype violation: *how many rows contain a value that its type differs from the type specified for this particular column in the dataset's schema.*
 
-Data Cleansing applied? 
+Data Cleansing applied? *Yes/No*
+
+
 
 
