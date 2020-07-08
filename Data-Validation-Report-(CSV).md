@@ -51,33 +51,33 @@ The statistics  vary depending on the column datatype.
 #### Statistic table for Integer Datatype
 | statistic field | explanation |
 |:----------------|-------------:|
-|Mode | most frequent value in the column|
+|Mode | *most frequent value in the column* |
 |Number of occurrences for the most frequent value (mode) | |
 |Minimum value |  |
 |Maximum value |  |
-|25% of records are below this value(limit value of the first quartile)| Q1 |
-| 50% of records are below this value (median)| Q2 |
-| 75% of records are below this value (limit value of the third quartile)| Q3 |
+|25% of records are below this value(limit value of the first quartile)| *Q1* |
+| 50% of records are below this value (median)| *Q2* |
+| 75% of records are below this value (limit value of the third quartile)| *Q3* |
 
 #### Statistic table for Numerical Datatype
 | statistic field | explanation |
 |:----------------|-------------:|
 | Mean | the expected value or average|
-| Standard deviation | measure of the amount of variation of a set of values |
+| Standard deviation | *measure of the amount of variation of a set of values* |
 | Minimum value |  |
 | Maximum value |  |
-| 25% of records are below this value(limit value of the first quartile) | Q1 |
-| 50% of records are below this value (median) | Q2 |
-| 75% of records are below this value (limit value of the third quartile) | Q3 |
-| Outlier upper bound | mean + 3 * standard deviation |
-| Outlier lower bound | mean - 3 * standard deviation |
+| 25% of records are below this value(limit value of the first quartile) | *Q1* |
+| 50% of records are below this value (median) | *Q2* |
+| 75% of records are below this value (limit value of the third quartile) | *Q3* |
+| Outlier upper bound | *mean + 3 * standard deviation* |
+| Outlier lower bound | *mean - 3 * standard deviation* |
 | Total number of outliers (outside 3 std.dev) | |
-| Rows with outliers | list of [row number, value]|
+| Rows with outliers | *list of [row number, value]*|
 
 #### Statistic table for Date Datatype
 | statistic field | explanation |
 |:----------------|-------------:|
-|Mode | most frequent value in the column|
+|Mode | *most frequent value in the column* |
 |Number of occurrences for the most frequent value (mode) | |
 |Minimum value |  |
 |Maximum value |  |
@@ -86,7 +86,7 @@ The statistics  vary depending on the column datatype.
 | statistic field | explanation |
 |:----------------|-------------:|
 |Count of unique values (for text variables) | |
-|Most frequent value |most frequent value in the column |
+|Most frequent value | *most frequent value in the column* |
 |Number of occurrences for most frequent value| |
 |5 most frequent values |  |
 |5 least frequent values |  |
