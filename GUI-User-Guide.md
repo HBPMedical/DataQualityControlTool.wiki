@@ -26,7 +26,7 @@ After reviewing the **Data Validation** pdf report created in the previous step 
 ![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/gui_dicom_screenshot.png)
 
 ### Data Validation
-We select the **Dicom Root Folder** where all the DICOM  are stored. It is assumed that for each patient there is a subfolder containing all the MRI dcm files, **note** that a patient could have more than one MRI. Then, we select the the **Output Report Folder** where the report files will be placed. If the folder does not exist, the tool will create it.
+We select the **Dicom Root Folder** where all the DICOM  are stored. It is assumed that for each patient there is a subfolder containing all the MRI dcm files, **note** that a patient could have more than one MRI. Then, we select the the **Output Report Folder** where the report files will be placed. If the folder does not exist, the tool will create it. Then, we press the **Create Report** button.
 
 The tool creates in the `<report folder>`, a pdf report file (`dicom_report.pdf`) and, depending of the results, also creates the following csv files :
 
@@ -45,7 +45,7 @@ If there are valid sequences then the tool will create this csv file. A sequence
 
 The value of the sequence tags `SeriesDescription` and `SeriesDate` are dirived from the headers in the  dicom files - more specifically, the value of a sequence tag is the most frequent value of this particular tag found in the sequence's dicom files.
 
-### invalidsequences.csv
+#### invalidsequences.csv
 
 If there are invalid sequences the tool will create this csv file with the following headers:
 
@@ -55,7 +55,7 @@ If there are invalid sequences the tool will create this csv file with the follo
 -   `Invilid_dicoms` is the number of invalid dicom files the current sequence.  
 -   `Error1` - `Error6` is an error description that explains the reason why the sequence is characterized as 'invalid'
 
-### invaliddicoms.csv
+#### invaliddicoms.csv
 
 If a dicom file does not have at least one of the mandatory tags as described in the MIP specification found [here](https://hbpmedical.github.io/deployment/data/), then it will be characterized as 'invald'.
 If there are invalid dicoms in the DICOM dataset, the tool will create this csv file with the following headers:
@@ -64,15 +64,20 @@ If there are invalid dicoms in the DICOM dataset, the tool will create this csv 
 
 -   `MissingTags` is a list of the missing mandatory DICOM tags.
 
-### notprocessed.csv
+#### notprocessed.csv
 
 If in the given root folder are some files that the QC tool can not process (not dicom files, corrupted dicom files etc), the tool will create this csv file with the following headers describing the location of those files:
 
 `Folder`, `File`
 
-### mri_visits.csv
+#### mri_visits.csv
 
 This file contains MRI visit information for each patient. This file is necessary for the HBP MIP DataFactory's [Step3_B](https://github.com/HBPMedical/ehr-datafactory-template#importing-the-volumetric-brain-features-into-the-i2b2-capture-database) and it has the following headers:
 
 `PATIENT_ID`, `VISIT_ID`, `VISIT_DATE`
 
+### Data Cleaning
+If we want to filter out the invalid MRI sequences and reorganize the dcm files of the valid MRIs in a suitable folder structure for importing them into [LORIS-for-MIP](), repeat the previous step and select the **Reorganize files for Loris pipeline** check button.
+
+For the LORIS pipeline the dcm files are reorganized in stored in a folder structure `<loris_folder>/<patientid><patientid_visitcount>`.
+All the dcm sequence files that belong to the same scanning session (visit) are stored in the common folder `<patientid_visitcount>`.  
