@@ -21,4 +21,4 @@ Total number of invalid MRI sequences:
 Total number of invalid DICOM (.dcm) files: 
 
 ## Section with of MRI protocols
-Here all the distinct MRI protocols (of all valid and invalid Sequences) are listed in a table. Those protocols are retrieved from the `SeriesDescription` Dicom tag. 
+Here, all the distinct MRI protocols (of all valid and invalid Sequences) are listed in a table. Those protocols are retrieved from the `SeriesDescription` Dicom tag. 
