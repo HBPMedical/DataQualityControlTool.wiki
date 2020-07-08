@@ -55,20 +55,20 @@ The statistics  vary depending on the column datatype.
 |Number of occurrences for the most frequent value (mode) | |
 |Minimum value |  |
 |Maximum value |  |
-|25% of records are below this value(limit value of the first quartile)| *Q1* |
-| 50% of records are below this value (median)| *Q2* |
-| 75% of records are below this value (limit value of the third quartile)| *Q3* |
+|25% of records are below this value(limit value of the first quartile)| *the middle number between the smallest number and the median of the  set of values* |
+| 50% of records are below this value (median)| *the median of the set of values / 50% of the data lies below this point* |
+| 75% of records are below this value (limit value of the third quartile)| *the middle value between the median and the highest value of the set of values* |
 
 #### Statistic table for Numerical Datatype
 | statistic field | explanation |
 |:----------------|-------------:|
-| Mean | the expected value or average|
+| Mean | *the expected value or average* |
 | Standard deviation | *measure of the amount of variation of a set of values* |
 | Minimum value |  |
 | Maximum value |  |
-| 25% of records are below this value(limit value of the first quartile) | *Q1* |
-| 50% of records are below this value (median) | *Q2* |
-| 75% of records are below this value (limit value of the third quartile) | *Q3* |
+|25% of records are below this value(limit value of the first quartile)| *the middle number between the smallest number and the median of the  set of values* |
+| 50% of records are below this value (median)| *the median of the set of values / 50% of the data lies below this point* |
+| 75% of records are below this value (limit value of the third quartile)| *the middle value between the median and the highest value of the set of values* |
 | Outlier upper bound | *mean + 3 * standard deviation* |
 | Outlier lower bound | *mean - 3 * standard deviation* |
 | Total number of outliers (outside 3 std.dev) | |
@@ -85,8 +85,33 @@ The statistics  vary depending on the column datatype.
 #### Statistic table for Text Datatype
 | statistic field | explanation |
 |:----------------|-------------:|
-|Count of unique values (for text variables) | |
-|Most frequent value | *most frequent value in the column* |
-|Number of occurrences for most frequent value| |
-|5 most frequent values |  |
-|5 least frequent values |  |
+| Count of unique values (for text variables) | |
+| Most frequent value | *most frequent value in the column* |
+| Number of occurrences for most frequent value | |
+| 5 most frequent values |  |
+| 5 least frequent values |  |
+
+#### Statistic table for Nominal Datatype
+| statistic field | explanation |
+|:----------------|-------------:|
+| Most frequent value | *most frequent value in the column* |
+| Number of occurrences for most frequent value | |
+| List of category values |  |
+| Number of categories |  |
+
+### Suggested corrections for datatype violations
+If there are datatype violations and the tool succeeds to find corrections for some of them, then the suggested corrections are presented in a table with the following structure.
+
+| invalid value | proposed correction |
+|---------------|---------------------|
+
+
+### Suggested corrections for constraint violations
+If there are constraint violations and the tool succeeds to find corrections for some of them, then the suggested corrections are presented in a table with the following structure.
+
+| invalid value | proposed correction |
+|---------------|---------------------|
+
+### Values that will be replaced with null
+
+The invalid values that the tool has not been able to propose any corrections,  will be replaced with *null*. Those invalid values are presented in this section in a list. 
