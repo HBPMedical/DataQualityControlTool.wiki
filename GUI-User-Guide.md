@@ -77,7 +77,7 @@ This file contains MRI visit information for each patient. This file is necessar
 `PATIENT_ID`, `VISIT_ID`, `VISIT_DATE`
 
 ### Data Cleaning
-If we want to filter out the invalid MRI sequences and reorganize the dcm files of the valid MRIs in a suitable folder structure for importing them into [LORIS-for-MIP](), repeat the previous step and select the **Reorganize files for Loris pipeline** check button.
+If we want to filter out the invalid MRI sequences and reorganize the dcm files of the valid MRIs in a suitable folder structure for importing them into [LORIS-for-MIP](https://github.com/aueb-wim/LORIS-for-MIP), repeat the previous step and select the **Reorganize files for Loris pipeline** check button.
 
-For the LORIS pipeline the dcm files are reorganized in stored in a folder structure `<loris_folder>/<patientid><patientid_visitcount>`.
+For the LORIS pipeline the dcm files are reorganized in stored in a folder structure `<ouput_report_folder>/<patientid><patientid_visitcount>`.
 All the dcm sequence files that belong to the same scanning session (visit) are stored in the common folder `<patientid_visitcount>`.  
