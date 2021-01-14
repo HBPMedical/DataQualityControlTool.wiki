@@ -2,7 +2,7 @@
 
 The tool has a tab for each data type (tabular, DICOM) and the usage of the GUI is a straightforward procedure.
 
-## Tabular Tab
+## CSV Tab
 
 ![tabular tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_csvtab.png)
 
