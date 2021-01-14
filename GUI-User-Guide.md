@@ -10,14 +10,18 @@ The tool has a tab for each data type (tabular, DICOM) and the usage of the GUI 
 The user loads the dataset csv file.
 
 If we need to validate the data, we need to have a json file containing the table schema (metadata) of the dataset csv file.
-This json must follows a modified [frictionless data table-schema specifications](https://specs.frictionlessdata.io/table-schema/) or MIP's Data-Catalogue specifications. 
+This json must may follows either a modified [frictionless data table-schema specifications](https://specs.frictionlessdata.io/table-schema/) or MIP's Data-Catalogue specification schema. 
 
-The modified schema of that json file can be found [here](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/mip-table-schema.json). In short, it is a simple modification that adds **MIPType** property in the **field** json object. The acceptable values for this property are `text`, `numerical`, `integer`, `nominal` and `date`, depending on the original **field** object **type** property value.
+About frictionless schema, the modified schema of that json file can be found [here](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/mip-table-schema.json). In short, it is a simple modification that adds **MIPType** property in the **field** json object. The acceptable values for this property are `text`, `numerical`, `integer`, `nominal` and `date`, depending on the original **field** object **type** property value.
 
-Also, in the case where the dataset belongs to a certain CDE pathology, there is the option to download the dataset's schema from Data Catalogue. In that case, the user can save the schema file in a local drive.
- 
+Also, in the case where the dataset belongs to a certain MIP's pathology, there is the option to download the dataset's CDE schema from Data Catalogue. In that case, the user can save the schema file in a local drive.
 
-Both, inferred schema file and the pdf report, will be saved in the given  **output folder**, by clicking **Create Report** button. The names of the output files will be:
+For the report, there are two options file formats:
+* pdf
+* excel (xlsx) 
+
+The input field **outlier threshold** is 
+The report file will be saved in the given  **output folder**, by clicking **Create Report** button. The name of the output file will be:
 * `<dataset>`_report.pdf
 
 ### Data Cleaning
