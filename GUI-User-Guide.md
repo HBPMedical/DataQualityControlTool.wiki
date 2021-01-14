@@ -26,7 +26,7 @@ The report file will be saved in the given  **output folder**, by clicking **Cre
 * `<dataset>`_report.pdf
 
 ### Data Cleaning
-After reviewing the **Data Validation** report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps  and select the **Perform Data Cleaning** check button. The cleaned dataset file will be saved in the report folder using the original daatset name with the addition of the suffix '_corrected'.
+After reviewing the **Data Validation** report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps  and select the **Perform Data Cleaning** check button. The cleaned dataset file will be saved in the report folder using the original dataset name with the addition of the suffix '_corrected'.
 
 
 ***
