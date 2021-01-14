@@ -7,7 +7,7 @@ The tool has a tab for each data type (tabular, DICOM) and the usage of the GUI 
 ![tabular tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_csvtab.png)
 
 ### Data Validation
-The user loads the dataset csv file.
+First we have to load the dataset csv file.
 
 If we need to validate the data, we need to have a json file containing the table schema (metadata) of the dataset csv file.
 This json must may follows either a modified [frictionless data table-schema specifications](https://specs.frictionlessdata.io/table-schema/) or MIP's Data-Catalogue specification schema. 
@@ -20,21 +20,29 @@ For the report, there are two options file formats:
 * pdf
 * excel (xlsx) 
 
-The input field **outlier threshold** is 
+**outlier threshold** input field is related with the outlier detection for numerical variables of the incoming dataset. The way that the Data Quality Control tool handles the outlier detection of a certain numerical variable, is that first calculates the **mean** and the **standard deviation** based on the valid values of that column and then calculates the upper and the lower limit by the formula: `upper_limit = mean + outlier threshold * standard deviation`, `lower_limit = mean - outlier threshold * standard deviation`. If any value is outside those limits then it is considered as an outlier. 
+
 The report file will be saved in the given  **output folder**, by clicking **Create Report** button. The name of the output file will be:
 * `<dataset>`_report.pdf
 
 ### Data Cleaning
-After reviewing the **Data Validation** pdf report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps (we don't use the infer schema option in any case) and select the **Perform Data Cleaning** check button. **Caution!** The original dataset csv file will be replaced by the "cleaned" one!
+After reviewing the **Data Validation** report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps  and select the **Perform Data Cleaning** check button. **Caution!** The cleaned dataset file will be saved in the report folder using the original datset name with the addition of the suffix '_corrected'.
+
+
+***
 
 ## Infer Tab
 
 ![Inference tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_infertab.png)
 
+In this tab we can infer a dataset's schema and save it to the local disk. The schema could be saved in two formats:
+1. Frictionless spec json
+2. Data Catalogue's spec Excel (xlsx) file, that can be used for creating a new CDE pathology version. 
 
-If we don't have a metadata file, we can create a new one by selecting the **Infer schema** checkbox. After that, we give the number of rows that the tool will based on for the schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
+In the infer option section, we give the number of rows that the tool will based on for the schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
 
-By clicking on **Save Schema** button, we could save the metadata json. Then, we can edit the file by using any text editor, and make any corrections needed. For example, correcting the **MIPType** or removing/adding categories for `nominal` MIPType variables.
+If we choose the Data Catalogue's excel as an output, the tool offers the option of suggesting CDE variables for each column of the incoming dataset. This option is possible, only when a CDE dictionary is provided. This dictionary is an excel file that contains information for all the CDE variables that are included or will be included in the MIP (this dictionary will be available in the Data Catalogue in the near future). The tool calculates a similarity measure for each column based on the column name similarity (80%) and the value range similarity (20%). The similarity measure takes values between 0 and 1. In the field **similarity threshold** we can define the minimum similarity measure between an incoming column and a CDE variable that need to be met in order the tool to suggest that CDE variable as a possible correspondence. The tool stores those CDE suggestions in the excel file in the column named **CDE** and  also stores the corresponding concept path under the column **conceptPath**.
+
 
 ## DICOM Tab
 ![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_dicomtab.png)
