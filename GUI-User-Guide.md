@@ -22,6 +22,10 @@ Alternatively, we could skip saving the json metadata file and just produce a re
 ### Data Cleaning
 After reviewing the **Data Validation** pdf report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps (we don't use the infer schema option in any case) and select the **Perform Data Cleaning** check button. **Caution!** The original dataset csv file will be replaced by the "cleaned" one!
 
+## Infer Tab
+
+![Inference tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_infertab.png)
+
 ## DICOM Tab
 ![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_dicomtab.png)
 
