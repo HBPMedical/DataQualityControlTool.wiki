@@ -4,7 +4,7 @@ The tool has a tab for each data type (tabular, DICOM) and the usage of the GUI 
 
 ## Tabular Tab
 
-![tabular tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/gui_csv_screenshot.png)
+![tabular tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_csvtab.png)
 
 ### Data Validation
 The user loads the dataset csv file first and selects the column that contains the primary key of each row (this information is necessary for the tool to produce statistics about row completion).
