@@ -23,7 +23,7 @@ Alternatively, we could skip saving the json metadata file and just produce a re
 After reviewing the **Data Validation** pdf report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps (we don't use the infer schema option in any case) and select the **Perform Data Cleaning** check button. **Caution!** The original dataset csv file will be replaced by the "cleaned" one!
 
 ## DICOM Tab
-![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/gui_dicom_screenshot.png)
+![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DCQtool_v3_dicomtab.png)
 
 ### Data Validation
 We select the **Dicom Root Folder** where all the DICOM  are stored. It is assumed that for each patient there is a subfolder containing all the MRI dcm files, **note** that a patient could have more than one MRI. Then, we select the the **Output Report Folder** where the report files will be placed. If the folder does not exist, the tool will create it. Then, we press the **Create Report** button.
