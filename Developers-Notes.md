@@ -8,3 +8,4 @@ The packaging procedure must be done in a Linux machine with a docker client ins
 
  the instructions in [dh-virtualenv cookbook](https://dh-virtualenv.readthedocs.io/en/1.2.1/howtos.html#multi-platform-builds-in-docker)
 
+https://sourceforge.net/projects/vcxsrv/
