@@ -1,20 +1,10 @@
 # Packaging
-
-## Windows
+The approach of creating .deb files is selected for packaging and distributing the tool due to incompatibility issues of some python packages with windows. Hence, windows users must deploy the tool through WSL 2. See [here](https://www.configserverfirewall.com/windows-10/windows-subsystem-for-linux-2/) how to enable WSL.
+## Procedure
+The packaging procedure must be done in a Linux machine with a docker client installed.
 ### Prerequisites
-* Python 3.5 or higher
-* penv
-1. Clone the repo in a local folder or download and extract the zip file from the github repo.
-2. Create a python virtual environment
-```bash
-python -m venv /path/to/virtualenv/name
-```
-3. Activate the virtual enviroment by running the activate.bat file in /path/to/virtualenv/name/Scripts/activate.bat
-4. Install Pyinstaller package.
-```bash
-pip install pyinstaller
-```
-5. Install the requirements python packages. In the main code folder give:
-```bash
-pip install -r requirements.txt
-```
+* Docker client 
+* [dh-virtualenv](https://dh-virtualenv.readthedocs.io/en/1.2.1/)
+
+ the instructions in [dh-virtualenv cookbook](https://dh-virtualenv.readthedocs.io/en/1.2.1/howtos.html#multi-platform-builds-in-docker)
+
