@@ -26,6 +26,16 @@ pyinstaller qctoolgui_windows.spec
 8. Zip the dist\MipDataQualityControlTool folder
 9. use the NSIS to create a self-extract installer
 
+## MacOS
+1. install homebrew
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+2. Install Python, cairo, Pango and GDK-PixBuf using Homebrew:
+```bash
+brew install python3 cairo pango gdk-pixbuf libffi
+```
+
 ## Ubuntu
 
 * Docker client 
