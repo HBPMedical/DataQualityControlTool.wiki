@@ -4,6 +4,7 @@
 ### Prerequisites
 * python3 latest version (not Microsoft Store version)
 * include python executable in PATH system
+* NSIS - [Nullsoft Scriptable Installer](https://nsis.sourceforge.io/Download) for making a self-extract installer
 
 1. Clone or unzip the code in a Windows machine folder.
 2. Create a virtual enviroment
@@ -20,8 +21,10 @@ pip install pyinstaller
 6. update paths in added_files list .spec file
 7. run pyinstaller 
 ```
-pyinstaller qcguiexe.spec
+pyinstaller qctoolgui_windows.spec
 ``` 
+8. Zip the dist\MipDataQualityControlTool folder
+9. use the NSIS to create a self-extract installer
 
 ## Ubuntu
 
