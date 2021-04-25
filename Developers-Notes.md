@@ -1,8 +1,30 @@
 # Packaging
-The approach of creating .deb files is selected for packaging and distributing the tool due to incompatibility issues of some python packages with windows. Hence, windows users must deploy the tool through WSL 2. See [here](https://www.configserverfirewall.com/windows-10/windows-subsystem-for-linux-2/) how to enable WSL.
-## Procedure
-The packaging procedure must be done in a Linux machine with a docker client installed.
+
+## Windows
 ### Prerequisites
+* python3 latest version (not Microsoft Store version)
+* include python executable in PATH system
+
+1. Clone or unzip the code in a Windows machine folder.
+2. Create a virtual enviroment
+```
+python -m venv <name of virutalenv>
+```
+4. activate the virtualenv
+5. install wheel package, the requirements.txt (remove the pytest and weasyprint from it) and pyinstaller
+```
+pip install wheel
+pip install -r requirements.txt
+pip install pyinstaller
+```
+6. update paths in added_files list .spec file
+7. run pyinstaller 
+```
+pyinstaller qcguiexe.spec
+``` 
+
+## Ubuntu
+
 * Docker client 
 * [dh-virtualenv](https://dh-virtualenv.readthedocs.io/en/1.2.1/)
 
