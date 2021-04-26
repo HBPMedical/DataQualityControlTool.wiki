@@ -18,7 +18,7 @@ pip install wheel
 pip install -r requirements.txt
 pip install pyinstaller
 ```
-6. update paths in added_files list .spec file
+6. update paths (inluded_files and pathex) in added_files list .spec file
 7. run pyinstaller 
 ```
 pyinstaller qctoolgui_windows.spec
@@ -50,7 +50,7 @@ pip3 install wheel
 pip3 install -r requirements.txt
 pip3 install pyinstaller
 ```
-6. update paths in added_files list .spec file
+6. update paths (inluded_files and pathex) in added_files list .spec file
 7. run pyinstaller
 ```
 pyinstaller qctoolgui_macos.spec
