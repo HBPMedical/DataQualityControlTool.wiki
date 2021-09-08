@@ -1,4 +1,4 @@
-# Packaging
+# Packaging (not applicable to version 4.0)
 
 ## Windows
 ### Prerequisites
