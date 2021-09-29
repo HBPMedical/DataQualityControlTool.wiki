@@ -4,7 +4,7 @@ The tool has a tab for each data type (tabular, DICOM) and the usage of the GUI 
 
 ## CSV Tab
 
-![tabular tab](https://https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/DQCTool_v4_infertab1.png)
+![tabular tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/DQCTool_v4_infertab1.png)
 
 ### Data Validation
 First we have to load the dataset csv file.
