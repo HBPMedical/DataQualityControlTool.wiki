@@ -33,7 +33,7 @@ After reviewing the **Data Validation** report created in the previous step (Ple
 
 ## Infer Tab
 
-![Inference tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/DQCTool_v4_infertab2.png)
+![Inference tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_infer_tab_1.png)
 
 In this tab we can infer a dataset's schema and save it to the local disk. The schema could be saved in two formats:
 1. Frictionless spec json
