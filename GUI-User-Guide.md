@@ -4,7 +4,7 @@ The tool has a tab for each data type (tabular, DICOM) and the usage of the GUI 
 
 ## CSV Tab
 
-![tabular tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_csvtab.png)
+![tabular tab](https://https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/DQCTool_v4_infertab1.png)
 
 ### Data Validation
 First we have to load the dataset csv file.
@@ -33,7 +33,7 @@ After reviewing the **Data Validation** report created in the previous step (Ple
 
 ## Infer Tab
 
-![Inference tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_infertab.png)
+![Inference tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/DQCTool_v4_infertab2.png)
 
 In this tab we can infer a dataset's schema and save it to the local disk. The schema could be saved in two formats:
 1. Frictionless spec json
@@ -45,7 +45,7 @@ If we choose the Data Catalogue's excel as an output, the tool offers the option
 
 
 ## DICOM Tab
-![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/DQCtool_v3_dicomtab.png)
+![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v3.0/DQCtool_v3_dicomtab.png)
 
 ### Data Validation
 We select the **Dicom Root Folder** where all the DICOM  are stored. It is assumed that for each patient there is a subfolder containing all the MRI dcm files, **note** that a patient could have more than one MRI. Then, we select the the **Output Report Folder** where the report files will be placed. If the folder does not exist, the tool will create it. Then, we press the **Create Report** button.
