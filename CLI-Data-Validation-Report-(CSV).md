@@ -1,4 +1,6 @@
-# terminal command
+# Data Validation Report (CSV)
+
+terminal command and options:
 
 ``` shell
 Usage: qctool csv <options> <csv file> <schema json>
@@ -27,8 +29,10 @@ Options:
 
 The report file will be saved in the folder where the incoming dataset file is located.
 
+## General
+
 The Data Validation report has 2 major report types:
-# General
+
 
  1) Report with dataset's overall statistics and rows percentages about data completion and validation.
  2) Report for each dateset column with statistics about the values, validation results and suggestions for correcting the invalid data.
