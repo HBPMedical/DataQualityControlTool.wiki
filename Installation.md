@@ -160,7 +160,7 @@ The above instuctions are taken from the [Official Microsoft site](https://docs.
 
 1. Install the application through the Microsoft Store
 2. When installing, in Windows Defender Firewall pop up, please check both boxes for Private and Public networks.
-3. In GWSL click the `GWSL Distro Tools` and select the previously installed Ubuntu distro and select the Display/audio auto-exporting option.
+3. In GWSL click the `GWSL Distro Tools` and select the previously installed Ubuntu distro and select the Display/audio auto-exporting option. ![GWSL 1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/GWSL_1.jpg)
 4. In the same distro menu, click the `Reboot` option, so the changes would take effect.
 
 ## **Setup Xming (case of not using the GWLS)**
