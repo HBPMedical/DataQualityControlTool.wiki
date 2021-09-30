@@ -1,4 +1,4 @@
-For profiling/validating a csv dataset:
+# Profiling and Validating a CSV dataset:
 
 ``` shell
 Usage: qctool csv <options> <csv file> <schema json>
@@ -27,11 +27,11 @@ Options:
 
 The report file will be saved in the folder where the incoming dataset file is located.
 
-#### Data Cleaning
+## Data Cleaning
 
 After reviewing the **Data Validation** report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. The cleaned dataset file will be saved in same folder where the incoming dataset is located by using the original dataset name with the addition of the suffix '_corrected'.
 
-For infering a dataset's schema:
+# Inference of a CSV dataset's schema  
 
 ```shell
 Usage: qctool infercsv <options> <csv file>
@@ -60,7 +60,9 @@ Options:
   --help                       Show this message and exit.
 ```
 
- The schema could be saved in two formats:
+## Supported schema formats
+
+The schema could be saved in two formats:
 
 1. Frictionless spec json
 2. Data Catalogue's spec Excel (xlsx) file, that can be used for creating a new CDE pathology version.
@@ -69,7 +71,7 @@ In the infer option section, we give the number of rows that the tool will based
 
 If we choose the Data Catalogue's excel as an output, the tool offers the option of suggesting CDE variables for each column of the incoming dataset. This option is possible, only when a CDE dictionary is provided. This dictionary is an excel file that contains information for all the CDE variables that are included or will be included in the MIP (this dictionary will be available in the Data Catalogue in the near future). The tool calculates a similarity measure for each column based on the column name similarity (80%) and the value range similarity (20%). The similarity measure takes values between 0 and 1. With the option **similarity threshold** we can define the minimum similarity measure between an incoming column and a CDE variable that need to be met in order the tool to suggest that CDE variable as a possible correspondence. The tool stores those CDE suggestions in the excel file in the column named **CDE** and  also stores the corresponding concept path under the column **conceptPath**.
 
-For profiling a dicom dataset:
+# DICOM MRI metadata validation
 
 ``` shell
 Usage: qctool dicom <options> <dicom folder> <report folder>
@@ -79,12 +81,14 @@ Usage: qctool dicom <options> <dicom folder> <report folder>
 
 `<report folder>` is the folder where the report files will be placed. If the folder does not exist, the tool will create it.
 
-Options: 
+## Options 
 
 `--loris_folder`  folder path where the dcm files are reorganized for LORIS pipeline
 
 For the LORIS pipeline the dcm files are reorganized and stored in a folder structure `<loris_folder>/<patientid>/<patientid_visitcount>`.
 All the dcm sequence files that belong to the same scanning session (visit) are stored in the common folder `<patientid_visitcount>`.
+
+## Output files
 
 The tool creates in the `<report folder>`, a pdf report file (`dicom_report.pdf`) and, depending of the results, also creates the following csv files :
 
@@ -95,6 +99,10 @@ The tool creates in the `<report folder>`, a pdf report file (`dicom_report.pdf`
 -   mri_visits.csv
 
 The above files are created even if no valid/invalid sequences/dicoms files have been found. In such case, the files will be empty.
+
+### dicom_report.pdf
+
+Please refer to the repo wiki section [Reports - Descriptions and Details](https://github.com/aueb-wim/DataQualityControlTool/wiki/Reports---Descriptions-and-Details) for a detailed explanation of the content of this report. 
 
 ### validsequences.csv
 
