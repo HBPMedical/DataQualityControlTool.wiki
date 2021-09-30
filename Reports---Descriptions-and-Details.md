@@ -180,7 +180,7 @@ If in the given root folder are some files that the QC tool can not process (not
 
 # mri_visits.csv
 
-This file contains MRI visit information for each patient. This file is necessary for the HBP MIP DataFactory's [Step3_B](https://github.com/HBPMedical/ehr-datafactory-template#importing-the-volumetric-brain-features-into-the-i2b2-capture-database) and it has the following headers:
+This file contains MRI visit information for each patient. This file is necessary for the HBP MIP DataFactory's [Step3_B](https://github.com/HBPMedical/ehr-datafactory-template#importing-the-volumetric-brain-features-into-the-i2b2-capture-database) (not in use any more)and it has the following headers:
 
 `PATIENT_ID`, `VISIT_ID`, `VISIT_DATE`
 
