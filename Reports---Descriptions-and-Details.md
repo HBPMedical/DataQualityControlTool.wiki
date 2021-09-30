@@ -117,7 +117,9 @@ If there are constraint violations and the tool succeeds to find corrections for
 
 The invalid values that the tool has not been able to propose any corrections,  will be replaced with *null*. Those invalid values are presented in this section in a list. 
 
-# DICOM Metadata Validation Report (PDF)
+# DICOM MRI Metadata report files
+
+## dicom_report.pdf - DICOM Metadata Validation Report 
 
 The report has 3 major sections:
  1. Section with general information about the tool and execution parameters.   
@@ -126,20 +128,59 @@ The report has 3 major sections:
 
 Here is the template of the MRI Sequences Report along with some comments and explanations. 
 
-## General Information Section
+### General Information Section
 
 This Report is created on: * Date the report is created*
 Version of Data Quality Control Tool: *Version of the tool*
 Main folder path where DICOM files are stored: *folder path of the Dicom Root Folder*
 Total subfolders scanned: *number of subfolders that the tool has scanned and read the including dcm files, note there is an assumption of one subfolder per patient*
 
-## General and Validation Statistics Section
+### General and Validation Statistics Section
 
 Total number of patients with valid MRI sequences: 
 Total number of valid MRI sequences: 
 Total number of invalid MRI sequences: 
 Total number of invalid DICOM (.dcm) files: 
 
-## MRI protocols Section
+### MRI protocols Section
 Here, all the distinct MRI protocols (of all valid and invalid Sequences) are listed in a table. Those protocols are retrieved from the `SeriesDescription` Dicom tag. 
+
+# validsequences.csv
+
+If there are valid sequences then the tool will create this csv file. This file contains all the valid MRI sequences that found in given DICOM folder with the following headers discribing each sequence:
+
+`PatientID`, `StudyID`, `SeriesNumber`, `SeriesDescription`, `SeriesDate`
+
+The value of the sequence tags `SeriesDescription` and `SeriesDate` are dirived from the headers in the  dicom files - more specifically, the value of a sequence tag is the most frequent value of this particular tag found in the sequence's dicom files.
+
+# invalidsequences.csv
+
+If there are invalid sequences the tool will create this csv file with the following headers:
+
+`PatientID`, `StudyID`, `SeriesNumber`, `Slices`, `Invalid_dicoms`, `SeriesDescription`, `Error1`, `Error2`, `Error3`, `Error4`, `Error5`, `Error6`
+
+-   `Slices` is the number of dicom files that the current sequence is consist of (sum of valid and invalid dicoms).
+-   `Invilid_dicoms` is the number of invalid dicom files the current sequence.  
+-   `Error1` - `Error6` is an error description that explains the reason why the sequence is characterized as 'invalid'
+
+# invaliddicoms.csv
+
+If a dicom file does not have at least one of the mandatory tags as described in the MIP specification found [here](https://hbpmedical.github.io/deployment/data/), then it will be characterized as 'invald'.
+If there are invalid dicoms in the DICOM dataset, the tool will create this csv file with the following headers:
+
+`Folder`, `File`, `PatientID`, `StudyID`, `SeriesNumber`, `InstanceNumber`, `MissingTags`
+
+- `MissingTags` is a list of the missing mandatory DICOM tags.
+
+# notprocessed.csv
+
+If in the given root folder are some files that the QC tool can not process (not dicom files, corrupted dicom files etc), the tool will create this csv file with the following headers describing the location of those files:
+
+`Folder`, `File`
+
+# mri_visits.csv
+
+This file contains MRI visit information for each patient. This file is necessary for the HBP MIP DataFactory's [Step3_B](https://github.com/HBPMedical/ehr-datafactory-template#importing-the-volumetric-brain-features-into-the-i2b2-capture-database) and it has the following headers:
+
+`PATIENT_ID`, `VISIT_ID`, `VISIT_DATE`
 
