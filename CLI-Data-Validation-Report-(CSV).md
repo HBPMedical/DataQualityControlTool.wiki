@@ -1,6 +1,34 @@
-# Data Validation Report (CSV)
+# terminal command
+
+``` shell
+Usage: qctool csv <options> <csv file> <schema json>
+
+  This command produces a validation report for <csv file>.
+
+  The report file is stored in the same folder where <csv file> is located.
+
+  <schema json> file MUST be compliant with frirctionless   data table-
+  schema specs(https://specs.frictionlessdata.io/table-schema/) or   with
+  Data Catalogue json format.
+
+Options:
+  --clean                 Flag for performing data cleaning.The cleaned file will 
+                          be saved in the report folder.
+
+  -m, --metadata [dc|qc]  Select "dc" for Data Catalogue spec json
+                          or "qc" for frictionless spec json.
+
+  -r, --report [xls|pdf]  Select the report file format.
+  -o, --outlier FLOAT     outlier threshold in standard deviations.
+  --help                  Show this message and exit.
+  ```
+
+**outlier threshold** input field is related with the outlier detection for numerical variables of the incoming dataset. The way that the Data Quality Control tool handles the outlier detection of a certain numerical variable, is that first calculates the **mean** and the **standard deviation** based on the valid values of that column and then calculates the upper and the lower limit by the formula: `upper_limit = mean + outlier threshold * standard deviation`, `lower_limit = mean - outlier threshold * standard deviation`. If any value is outside those limits then it is considered as an outlier. 
+
+The report file will be saved in the folder where the incoming dataset file is located.
 
 The Data Validation report has 2 major report types:
+# General
 
  1) Report with dataset's overall statistics and rows percentages about data completion and validation.
  2) Report for each dateset column with statistics about the values, validation results and suggestions for correcting the invalid data.
