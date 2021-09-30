@@ -77,12 +77,8 @@ The tool calculates a similarity measure for each column based on the column nam
 
 The schema could be saved in two formats:
 
-1. Frictionless spec json
+1. [Frictionless spec json](https://github.com/aueb-wim/DataQualityControlTool/wiki/Files-Specifications)
 2. Data Catalogue's spec Excel (xlsx) file, that can be used for creating a new CDE pathology version.
-
-
-## 
-
 
 
 # DICOM MRI metadata validation
