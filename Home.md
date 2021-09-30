@@ -1,6 +1,7 @@
 Welcome to the Data Quality Control Tool wiki!
 
-Here you could find some useful explanations and technical details about the the Data Quality Control features. 
+Here you could find some useful explanations and technical details about the the Data Quality Control features.
+
 In [GUI Manual](https://github.com/aueb-wim/DataQualityControlTool/wiki/GUI-Manual) you can find the basic operations of the Data Quality Control Tool, both for tabular and DICOM (MRI) data. 
 
 In [Reports - Descriptions-and-Details](https://github.com/aueb-wim/DataQualityControlTool/wiki/Reports---Descriptions-and-Details) page there is a thorough explanation of the Reports produced in pdf format, both for a csv dataset and an MRI dataset.
