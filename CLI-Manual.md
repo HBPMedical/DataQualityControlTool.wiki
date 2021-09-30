@@ -109,11 +109,11 @@ Options:
 
 ## Options further explanation
 
-### <dicom folder>
+### `<dicom folder>`
 
 is the root folder where all DICOM files are stored. It is assumed that each subfolder corresponds to one patient.
 
-### <report folder>
+### `<report folder>`
 
 is the folder where the report files will be placed. If the folder does not exist, the tool will create it.
 
