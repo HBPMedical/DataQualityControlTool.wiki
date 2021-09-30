@@ -1,4 +1,4 @@
-# Data Validation Report of a CSV file
+# Data Validation Report of a CSV file (PDF)
 
 The Data Validation report has 2 major report types:
 
@@ -117,7 +117,7 @@ If there are constraint violations and the tool succeeds to find corrections for
 
 The invalid values that the tool has not been able to propose any corrections,  will be replaced with *null*. Those invalid values are presented in this section in a list. 
 
-# Data Validation Report (DICOM)
+# DICOM Metadata Validation Report (PDF)
 
 The report has 3 major sections:
  1. Section with general information about the tool and execution parameters.   
@@ -126,19 +126,20 @@ The report has 3 major sections:
 
 Here is the template of the MRI Sequences Report along with some comments and explanations. 
 
-## Section with general information
+## General Information Section
 
 This Report is created on: * Date the report is created*
 Version of Data Quality Control Tool: *Version of the tool*
 Main folder path where DICOM files are stored: *folder path of the Dicom Root Folder*
 Total subfolders scanned: *number of subfolders that the tool has scanned and read the including dcm files, note there is an assumption of one subfolder per patient*
 
-## Section with General and Validation Statistics 
+## General and Validation Statistics Section
 
 Total number of patients with valid MRI sequences: 
 Total number of valid MRI sequences: 
 Total number of invalid MRI sequences: 
 Total number of invalid DICOM (.dcm) files: 
 
-## Section with of MRI protocols
+## MRI protocols Section
 Here, all the distinct MRI protocols (of all valid and invalid Sequences) are listed in a table. Those protocols are retrieved from the `SeriesDescription` Dicom tag. 
+
