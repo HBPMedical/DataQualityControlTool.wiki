@@ -14,7 +14,7 @@ This json must may follows either a modified [frictionless data table-schema spe
 
 About frictionless schema, the modified schema of that json file can be found [here](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/mip-table-schema.json). In short, it is a simple modification that adds **MIPType** property in the **field** json object. The acceptable values for this property are `text`, `numerical`, `integer`, `nominal` and `date`, depending on the original **field** object **type** property value.
 
-Also, in the case where the dataset belongs to a certain MIP's pathology, there is the option to download the dataset's CDE schema from Data Catalogue. In that case, the user can save the schema file in a local drive.
+Also, in the case where the dataset belongs to a certain MIP's pathology, there is the option to download the dataset's CDE schema from [MIP Data Catalogue](datacatalogue.mip.ebrains.eu). The user may save the schema file in a local drive as a json file.
 
 For the report, there are two options file formats:
 * pdf
@@ -29,7 +29,9 @@ The report file will be saved in the given  **output folder**, by clicking **Cre
 
 ### Data Cleaning
 
-After reviewing the **Data Validation** report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps  and select the **Perform Data Cleaning** check button. The cleaned dataset file will be saved in the report folder using the original dataset name with the addition of the suffix '_corrected'.
+![cleaning suggestions window](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_datacleaing_suggestion_window_1.png)
+
+After reviewing the **Cleaning Suggestions** either by clicking the button **Show cleaning suggestions** or by referring the **Suggested corrections** section in the **Data Validation** report created in the previous step (Please refer to the [Report Files Descriptions and Details](https://github.com/aueb-wim/DataQualityControlTool/wiki/Report-Files---Descriptions-and-Details) wiki section for further details), we can proceed with the data cleaning operation by clicking the **Perform Cleaning** button. The cleaned dataset file will be saved in the report folder using the original dataset name with the addition of the suffix '_corrected'.
 
 
 ***
