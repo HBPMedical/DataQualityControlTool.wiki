@@ -33,6 +33,8 @@ The report file will be saved in the given  **output folder**, by clicking **Cre
 
 After reviewing the **Cleaning Suggestions** either by clicking the button **Show cleaning suggestions** or by referring the **Suggested corrections** section in the **Data Validation** report created in the previous step (Please refer to the [Report Files Descriptions and Details](https://github.com/aueb-wim/DataQualityControlTool/wiki/Report-Files---Descriptions-and-Details) wiki section for further details), we can proceed with the data cleaning operation by clicking the **Perform Cleaning** button. The cleaned dataset file will be saved in the report folder using the original dataset name with the addition of the suffix '_corrected'.
 
+For further details about the validating and cleaning procedure of the DQC tool please refer to the [Validation & Cleaning functionality per datatype](https://github.com/aueb-wim/DataQualityControlTool/wiki/Data-Validation-&-Cleaning-functionality-(CSV)) wiki section.
+
 
 ***
 
