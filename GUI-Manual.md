@@ -10,7 +10,7 @@ The tool has a tab for each data type (tabular, DICOM) and the usage of the GUI 
 First we have to load the dataset csv file.
 
 If we need to validate the data, we need to have a json file containing the table schema (metadata) of the dataset csv file.
-This json must may follows either a modified [frictionless data table-schema specifications](https://specs.frictionlessdata.io/table-schema/) or MIP's Data-Catalogue specification schema. 
+This json must may follows either a modified [frictionless data table-schema specifications](https://github.com/aueb-wim/DataQualityControlTool/wiki/Files-Specifications) or MIP's Data-Catalogue specification schema. 
 
 About frictionless schema, the modified schema of that json file can be found [here](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/mip-table-schema.json). In short, it is a simple modification that adds **MIPType** property in the **field** json object. The acceptable values for this property are `text`, `numerical`, `integer`, `nominal` and `date`, depending on the original **field** object **type** property value.
 
