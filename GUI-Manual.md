@@ -18,7 +18,9 @@ Also, in the case where the dataset belongs to a certain MIP's pathology, there 
 
 For the report, there are two options file formats:
 * pdf
-* excel (xlsx) 
+* excel (xlsx)
+
+For more details about the content of the above files, please refer to the [Report Files Descriptions and Details](https://github.com/aueb-wim/DataQualityControlTool/wiki/Report-Files---Descriptions-and-Details) wiki section.
 
 **outlier threshold** input field is related with the outlier detection for numerical variables of the incoming dataset. The way that the Data Quality Control tool handles the outlier detection of a certain numerical variable, is that first calculates the **mean** and the **standard deviation** based on the valid values of that column and then calculates the upper and the lower limit by the formula: `upper_limit = mean + outlier threshold * standard deviation`, `lower_limit = mean - outlier threshold * standard deviation`. If any value is outside those limits then it is considered as an outlier. 
 
@@ -26,6 +28,7 @@ The report file will be saved in the given  **output folder**, by clicking **Cre
 * `<dataset>`_report.pdf
 
 ### Data Cleaning
+
 After reviewing the **Data Validation** report created in the previous step (Please refer to the **Data Validation Report** wiki section for further details), we can proceed with the data cleaning operation. We repeat the previous steps  and select the **Perform Data Cleaning** check button. The cleaned dataset file will be saved in the report folder using the original dataset name with the addition of the suffix '_corrected'.
 
 
