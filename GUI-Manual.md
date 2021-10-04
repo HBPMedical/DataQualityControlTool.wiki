@@ -53,6 +53,8 @@ If we choose the Data Catalogue's excel as an output, the tool offers the option
 ## Data Mapping
 ![Data mapping tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1.png)
 
+Data 
+
 ## DICOM Tab
 ![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v3.0/DQCtool_v3_dicomtab.png)
 
