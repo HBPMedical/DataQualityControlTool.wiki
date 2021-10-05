@@ -53,7 +53,18 @@ If we choose the Data Catalogue's excel as an output, the tool offers the option
 ## Data Mapping
 ![Data mapping tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1.png)
 
-If a hospital wants to participate in a MIP Federation of a certain pathology, the hospital's data must be harmonized accordingly. The goal of data mapping is transforming the hospital's local variables to a set of variables of a target CDE pathology. 
+If a hospital wants to participate in a MIP Federation of a certain pathology, the hospital's data must be harmonized accordingly. The goal of data mapping is transforming the hospital's local variables to a set of variables of a target CDE pathology.
+
+### Step 1 - Target Schema Selection
+
+First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. If we choose the latter, then we select the `From DataCatalogue` tick box and then click the `Get pathologies` button to retrieve all Pathologies metadata that are currently stored in the Data Catalogue. Then we select first a Pathology from the drop down menu, and then a CDE version for the selected pathology.
+
+### Step 2 Source csv infer options
+
+In this step we s
+
+
+### Step 3 Data Mapping Configuration
 
 The mapping functionality is based on the MIPMap engine. 
 
