@@ -53,7 +53,9 @@ If we choose the Data Catalogue's excel as an output, the tool offers the option
 ## Data Mapping
 ![Data mapping tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1.png)
 
-If a hospital wants to participate in a MIP Federation of a certain pathology, the hospital's data must be harmonized accordingly. The goal of data mapping is transforming the hospital's local variables to a set of variables of a the target CDE pathology. The mapping functionality is based on the MIPMap engine. 
+If a hospital wants to participate in a MIP Federation of a certain pathology, the hospital's data must be harmonized accordingly. The goal of data mapping is transforming the hospital's local variables to a set of variables of a target CDE pathology. 
+
+The mapping functionality is based on the MIPMap engine. 
 
 ## DICOM Tab
 ![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v3.0/DQCtool_v3_dicomtab.png)
