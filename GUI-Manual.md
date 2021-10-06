@@ -78,12 +78,19 @@ Next to these selection boxes there are three buttons:
 - Edit, for editing an existing mapping
 - Remove, for deleting an existing mapping
 
-In the last two cases, to select a mapping we MUST select the CDE name from the `CDE` select box and NOT from the `Source Column` select box.
+In the last two cases, to select a mapping we **MUST** select the CDE name from the `CDE` select box and **NOT** from the `Source Column` select box.
 
 #### Creating a mapping
+![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
+![create mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_2.png)
+
+![create mapping3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_3.png)
 #### Editing a mapping
-
+![edit mapping](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion.png)
+![edit mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_2.png)
+![edit mapping3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_3.png)
+![edit mapping4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_4.png)
 #### Removing a mapping 
 
 ![mapping window1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window.png)
