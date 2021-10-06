@@ -55,7 +55,7 @@ If a hospital wants to participate in a MIP Federation of a certain pathology, t
 
 ### Step 1 - Target Schema Selection
 
-First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. If we choose the latter, then we select the `From DataCatalogue` tick box and then click the `Get pathologies` button to retrieve all Pathologies metadata that are currently stored in the Data Catalogue. Then, we select first a Pathology from the drop down menu, and then a CDE version for the selected pathology from the drop down menu next to the first one. Optionally, we can save the selected CDE schema in a Data Catalogue specification json file.
+First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. If we choose the latter, then we select the `From DataCatalogue` tick box and then click the `Get pathologies` button to retrieve all Pathologies metadata that are currently stored in the Data Catalogue. Then, we select first a Pathology from the drop down menu, and then a CDE version for the selected pathology from the drop down menu next to the first one. Optionally, we can save the selected CDE schema in a Data Catalogue's spec json file.
 
 ### Step 2 Source csv infer options
 
@@ -65,18 +65,30 @@ Also there is the option to load a CDE Dictionary, as in the [Dataset Schema Inf
 
 ### Step 3 Data Mapping Configuration
 
-The mapping functionality is based on the MIPMap engine. 
-
-![mapping window1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window.png)
-
 This step is the longest from the three and here the actual mapping design occurs. 
 
 First, we select the Source CSV file by clicking the `Select and Create` button. If we have loaded a CDE Dictionary in the previous step, then the `Suggest CDE correspondences` will be activated. If we click that button, the tool will try to find CDE correspondences for the incoming dataset variables, as described in the previous step.
 
+If we have run the CDE suggestions and some CDE correspondences (or mappings) have been found, those will be appeared in the `CDE` selection box. In the 'Source Columns` box we can see the source variables for each mapping.
 
+Next to these selection boxes there are three buttons: 
+- Add, for creating a new mapping
+- Edit, for editing an existing mapping
+- Remove, for deleting an existing mapping
+
+In the last two cases, to select a mapping we MUST select the CDE name from the `CDE` select box and NOT from the `Source Column` select box.
+
+#### Creating a mapping
+
+#### Editing a mapping
+
+#### Removing a mapping 
+
+![mapping window1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window.png)
 
 ![mapping window nominals](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_nominals.png)
 
+### Final step - Executing the mapping / Data Transformation 
 
 ***
 
