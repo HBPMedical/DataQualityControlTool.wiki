@@ -62,7 +62,7 @@ First, we select the target CDE schema (Pathology). This can be loaded from a js
 
 ### Step 2 Source csv infer options
 
-Currently, the tool does not support loading an existing source csv schema from a file, thus the source schema must be inferred first. As in the [Dataset Schema Inference](##Dataset Schema Inference) mentioned before, here we give the number of rows that the tool will based on for the source csv schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
+Currently, the tool does not support loading an existing source csv schema from a file, thus the source schema must be inferred first. As in the [Dataset Schema Inference](##dataset-schema-inference) mentioned before, here we give the number of rows that the tool will based on for the source csv schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
 
 This dictionary is an excel file that contains information for all the CDE variables that are included or will be included in the MIP (this dictionary will be available in the Data Catalogue in the near future). The tool calculates a similarity measure for each column based on the column name similarity (80%) and the value range similarity (20%). The similarity measure takes values between 0 and 1. In the field **similarity threshold** we can define the minimum similarity measure between an incoming column and a CDE variable that need to be met in order the tool to suggest that CDE variable as a possible correspondence. The tool stores those CDE suggestions in the excel file in the column named **CDE** and  also stores the corresponding concept path under the column **conceptPath**.
 
