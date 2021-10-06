@@ -35,9 +35,6 @@ After reviewing the **Cleaning Suggestions** either by clicking the button **Sho
 
 For further details about the validating and cleaning procedure of the DQC tool please refer to the [Validation & Cleaning functionality per datatype](https://github.com/aueb-wim/DataQualityControlTool/wiki/Data-Validation-&-Cleaning-functionality-(CSV)) wiki section.
 
-
-***
-
 ## Dataset Schema Inference
 
 ![Inference tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_infer_tab_1.png)
@@ -62,14 +59,26 @@ First, we select the target CDE schema (Pathology). This can be loaded from a js
 
 ### Step 2 Source csv infer options
 
-Currently, the tool does not support loading an existing source csv schema from a file, thus the source schema must be inferred first. As in the [Dataset Schema Inference](#dataset-schema-inference) mentioned before, here we give the number of rows that the tool will based on for the source csv schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
+Currently, the tool does not support loading an existing source csv schema from a file, thus the source schema must be inferred first. As in the [Dataset Schema Inference](#dataset-schema-inference) mentioned above, here we give the number of rows that the tool will based on for the source csv schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
 
-This dictionary is an excel file that contains information for all the CDE variables that are included or will be included in the MIP (this dictionary will be available in the Data Catalogue in the near future). The tool calculates a similarity measure for each column based on the column name similarity (80%) and the value range similarity (20%). The similarity measure takes values between 0 and 1. In the field **similarity threshold** we can define the minimum similarity measure between an incoming column and a CDE variable that need to be met in order the tool to suggest that CDE variable as a possible correspondence. The tool stores those CDE suggestions in the excel file in the column named **CDE** and  also stores the corresponding concept path under the column **conceptPath**.
-
+Also there is the option to load a CDE Dictionary, as in the [Dataset Schema Inference](#dataset-schema-inference). Here, with the use of a CDE Dictionary the tool can suggests mappings between the incoming hospital variables and CDE variables. **Note** Among the suggestions **may be CDE variables that are not included in the selected Pathology** from the previous [step](#step-2), in that case a warning message will be appeared in the console output. 
 
 ### Step 3 Data Mapping Configuration
 
 The mapping functionality is based on the MIPMap engine. 
+
+![mapping window1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window.png)
+
+This step is the longest from the three and here the actual mapping design occurs. 
+
+First, we select the Source CSV file by clicking the `Select and Create` button. If we have loaded a CDE Dictionary in the previous step, then the `Suggest CDE correspondences` will be activated. If we click that button, the tool will try to find CDE correspondences for the incoming dataset variables, as described in the previous step.
+
+
+
+![mapping window nominals](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_nominals.png)
+
+
+***
 
 ## DICOM Tab
 ![image dicom GUI](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v3.0/DQCtool_v3_dicomtab.png)
