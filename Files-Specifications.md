@@ -10,4 +10,8 @@ For describing the schema of a csv file, we use a modified version of the [Frict
 
 Those are the main Datatypes that are used in the HBP-MIP platform. 
 
-The **modified** schema of the **Table Schema** JSON object can be found [HERE](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/mip-table-schema.json).  
+The **modified** schema of the **Table Schema** JSON object can be found [HERE](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/mip-table-schema.json).
+
+# CDE Dictionary Excel file
+
+# Data Catalogue Excel file
