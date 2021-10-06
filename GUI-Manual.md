@@ -51,17 +51,20 @@ In the infer option section, we give the number of rows that the tool will based
 If we choose the Data Catalogue's excel as an output, the tool offers the option of suggesting CDE variables for each column of the incoming dataset. This option is possible, only when a CDE dictionary is provided. This dictionary is an excel file that contains information for all the CDE variables that are included or will be included in the MIP (this dictionary will be available in the Data Catalogue in the near future). The tool calculates a similarity measure for each column based on the column name similarity (80%) and the value range similarity (20%). The similarity measure takes values between 0 and 1. In the field **similarity threshold** we can define the minimum similarity measure between an incoming column and a CDE variable that need to be met in order the tool to suggest that CDE variable as a possible correspondence. The tool stores those CDE suggestions in the excel file in the column named **CDE** and  also stores the corresponding concept path under the column **conceptPath**.
 
 ## Data Mapping
+
 ![Data mapping tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1.png)
 
 If a hospital wants to participate in a MIP Federation of a certain pathology, the hospital's data must be harmonized accordingly. The goal of data mapping is transforming the hospital's local variables to a set of variables of a target CDE pathology.
 
 ### Step 1 - Target Schema Selection
 
-First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. If we choose the latter, then we select the `From DataCatalogue` tick box and then click the `Get pathologies` button to retrieve all Pathologies metadata that are currently stored in the Data Catalogue. Then we select first a Pathology from the drop down menu, and then a CDE version for the selected pathology.
+First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. If we choose the latter, then we select the `From DataCatalogue` tick box and then click the `Get pathologies` button to retrieve all Pathologies metadata that are currently stored in the Data Catalogue. Then, we select first a Pathology from the drop down menu, and then a CDE version for the selected pathology from the drop down menu next to the first one. Optionally, we can save the selected CDE schema in a Data Catalogue specification json file.
 
 ### Step 2 Source csv infer options
 
-In this step we s
+Currently, the tool does not support loading an existing source csv schema from a file, thus the source schema must be inferred first. As in the [Dataset Schema Inference](## Dataset Schema Inference) mentioned before, here we give the number of rows that the tool will based on for the source csv schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
+
+This dictionary is an excel file that contains information for all the CDE variables that are included or will be included in the MIP (this dictionary will be available in the Data Catalogue in the near future). The tool calculates a similarity measure for each column based on the column name similarity (80%) and the value range similarity (20%). The similarity measure takes values between 0 and 1. In the field **similarity threshold** we can define the minimum similarity measure between an incoming column and a CDE variable that need to be met in order the tool to suggest that CDE variable as a possible correspondence. The tool stores those CDE suggestions in the excel file in the column named **CDE** and  also stores the corresponding concept path under the column **conceptPath**.
 
 
 ### Step 3 Data Mapping Configuration
