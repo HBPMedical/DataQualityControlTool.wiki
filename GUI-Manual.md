@@ -57,9 +57,17 @@ If a hospital wants to participate in a MIP Federation of a certain pathology, t
 
 ### Step 1 - Target Schema Selection
 
-First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. If we choose the latter, then we select the `From DataCatalogue` tick box and then click the `Get pathologies` button to retrieve all Pathologies metadata that are currently stored in the Data Catalogue. Then, we select first a Pathology from the drop down menu, and then a CDE version for the selected pathology from the drop down menu next to the first one. Optionally, we can save the selected CDE schema in a Data Catalogue's spec json file.
+![step 1 image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_1.png)
+
+First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. 
+
+![step 1b image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_1b.png)
+
+If we choose the latter, then we select the `From DataCatalogue` tick box and then click the `Get pathologies` button to retrieve all Pathologies metadata that are currently stored in the Data Catalogue. Then, we select first a Pathology from the drop down menu, and then a CDE version for the selected pathology from the drop down menu next to the first one. Optionally, we can save the selected CDE schema in a Data Catalogue's spec json file.
 
 ### Step 2 Source csv infer options
+
+![step 2 image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_2.png)
 
 Currently, the tool does not support loading an existing source csv schema from a file, thus the source schema must be inferred first. As in the [Dataset Schema Inference](#dataset-schema-inference) mentioned above, here we give the number of rows that the tool will based on for the source csv schema inference. Also, we declare the maximum number of categories that a `nominal` MIPType variable can have. 
 
@@ -69,7 +77,11 @@ Also there is the option to load a CDE Dictionary, as in the [Dataset Schema Inf
 
 This step is the longest from the three and here the actual mapping design occurs. 
 
+![step 3 image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_3.png)
+
 First, we select the Source CSV file by clicking the `Select and Create` button. If we have loaded a CDE Dictionary in the previous step, then the `Suggest CDE correspondences` will be activated. If we click that button, the tool will try to find CDE correspondences for the incoming dataset variables, as described in the previous step.
+
+![step 3b image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_3b.png)
 
 If we have run the CDE suggestions and some CDE correspondences (or mappings) have been found, those will be appeared in the `CDE` selection box. In the 'Source Columns` box we can see the source variables for each mapping.
 
@@ -88,9 +100,13 @@ In the last two cases, to select a mapping we **MUST** select the CDE name from 
 ![create mapping3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_3.png)
 #### Editing a mapping
 ![edit mapping](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion.png)
+
 ![edit mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_2.png)
+
 ![edit mapping3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_3.png)
+
 ![edit mapping4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_4.png)
+
 #### Removing a mapping 
 
 ![mapping window1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window.png)
