@@ -110,21 +110,17 @@ Below, we can see an example expression involving 3 source columns from the sour
 
 ![expression example](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_expression1.png)
 
-We can create complicated expressions by inserting functions supported by MIPMap from the *Functions section*. By pressing the `plus` button the selected function expression **will be inserted at the expression box with some dummy arguments**. We **MUST** replace those arguments with the ones that we want we use, ie a source variable or a number. **Caution**, the argument **MUST** be of compatible data types (str, number, date).  Please refer to the [MIPMap supported functions](https://github.com/aueb-wim/DataQualityControlTool/wiki/MIPMap-supported-functions) wiki section for further details.
+We can create more complicated expressions by inserting functions supported by MIPMap from the *Functions section*. By pressing the `plus` button the selected function expression **will be inserted at the expression box with some dummy arguments**. We **MUST** replace those arguments with the ones that we want we use, for example a source variable or a number. **Caution**, the argument **MUST** be of compatible data type (str, number, date) with the ones that are supported by the selected function.  Please refer to the [MIPMap supported functions](https://github.com/aueb-wim/DataQualityControlTool/wiki/MIPMap-supported-functions) wiki section for further details.
 
 ![create mapping functions](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_functions.png)
 
+The `Category Replacement Function` is a special case of function that is used for in a mapping between two nominal variables (variables that has enumerated values). Let's see the following example to understand how it works.
 
- 
 #### Example of creating 1 to 1 mapping with nominal variables
 
 Let's try to create a new mapping between a nominal source variable and a nominal CDE variable. In our example we used as a target schema the Dementia pathology version 5, retrieved from the Data Catalogue. 
 
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
-
-The CDE variable that we are going to map is the DIAG_etiology_1, so we select it from the CDE drop-down box.
-
-![create mapping functions](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_functions.png)
 
 The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example. 
 
