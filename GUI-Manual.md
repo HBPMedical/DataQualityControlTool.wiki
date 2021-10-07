@@ -99,12 +99,19 @@ Please note the labels below the buttons:
 
 #### Example of creating 1 to 1 mapping with nominal variables
 
+Let's try to create a new mapping between a nominal source variable and a nominal CDE variable. In our example we used as a target schema the Dementia pathology version 5, retrieved from the Data Catalogue. 
+
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
+
+The CDE variable that we are going to map is the DIAG_etiology_1, so we select it from the CDE drop-down box.
 
 ![create mapping functions](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_functions.png)
 
-![create mapping step1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping.png)
+The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example.
 
+
+![create mapping step1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping.png)
+The CDE variable that we are going to map is the DIAG_etiology_1.
 
 ![create mapping step2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping2.png)
 
