@@ -83,7 +83,7 @@ First, we select the Source CSV file by clicking the `Select and Create` button.
 
 ![step 3b image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_3b.png)
 
-If we have run the CDE suggestions and some CDE correspondences (or mappings) have been found, those will be appeared in the `CDE` selection box. In the 'Source Columns` box we can see the source variables for each mapping.
+If we have run the CDE suggestions and some CDE correspondences (or mappings) have been found, those will be appeared in the `CDE` selection box. In the 'Source Columns` box we can see the source variables for each mapping. 
 
 Next to these selection boxes there are three buttons: 
 - Add, for creating a new mapping
@@ -91,6 +91,9 @@ Next to these selection boxes there are three buttons:
 - Remove, for deleting an existing mapping
 
 In the last two cases, to select a mapping we **MUST** select the CDE name from the `CDE` select box and **NOT** from the `Source Column` select box.
+
+Please note the labels below the buttons:
+- `CDEs mapped` is the number of CDEs that has a mapping from the source 
 
 #### Creating a mapping
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
@@ -108,10 +111,6 @@ In the last two cases, to select a mapping we **MUST** select the CDE name from 
 ![edit mapping4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_4.png)
 
 #### Removing a mapping 
-
-![mapping window1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window.png)
-
-![mapping window nominals](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_nominals.png)
 
 ### Final step - Executing the mapping / Data Transformation 
 
