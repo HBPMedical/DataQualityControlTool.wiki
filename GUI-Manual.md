@@ -97,13 +97,11 @@ Please note the labels below the buttons:
 - `CDEs mapped` is the number of CDEs that has been mapped to one or more source variables.
 - `CDEs not mapped` is the number of CDEs that are not mapped. 
 
-#### Creating a mapping
+#### Example of creating 1 to 1 mapping with nominal variables
 
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
 ![create mapping functions](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_functions.png)
-
-##### Example of 1 to 1 mapping with nominal variables
 
 ![create mapping step1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping.png)
 
@@ -114,7 +112,8 @@ Please note the labels below the buttons:
 
 ![create mapping step4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping4.png)
 
-#### Editing a mapping
+#### Example of editing an existing mapping
+
 ![edit mapping](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion.png)
 
 ![edit mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_2.png)
@@ -123,7 +122,6 @@ Please note the labels below the buttons:
 
 ![edit mapping4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_4.png)
 
-#### Removing a mapping 
 
 ### Final step - Executing the mapping / Data Transformation 
 
