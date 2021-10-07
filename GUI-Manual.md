@@ -136,6 +136,8 @@ First, we select the source variable enumeration (the number **1** in our case) 
 
 ![create mapping step3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping3.png)
 
+After creating all the possible enumeration replacements, we can click the `+` button to produce the MIPMap expression. The outcome of the `Category Replacement Function` is consisted of multiple 'if` statements. **Caution**, It is not recommended changing it. After that, we can press the `save` button in order to save the current mapping. 
+
 ![create mapping step4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping4.png)
 
 #### Example of editing an existing mapping
