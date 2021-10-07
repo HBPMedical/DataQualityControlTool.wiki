@@ -110,7 +110,7 @@ Below, we can see an example expression involving 3 source columns from the sour
 
 ![expression example](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_expression1.png)
 
-We can create complicated expressions by inserting functions supported by MIPMap from the *Functions section*.
+We can create complicated expressions by inserting functions supported by MIPMap from the *Functions section*. By pressing the `plus` button the selected function expression **will be inserted at the expression box with some dummy arguments**. We **MUST** replace those arguments with the ones that we want we use, ie a source variable or a number. **Caution**, the argument **MUST** be of compatible data types (str, number, date).  Please refer to the [MIPMap supported functions](https://github.com/aueb-wim/DataQualityControlTool/wiki/MIPMap-supported-functions) wiki section for further details.
 
 ![create mapping functions](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_functions.png)
 
