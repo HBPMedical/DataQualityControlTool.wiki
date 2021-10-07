@@ -93,12 +93,14 @@ Next to these selection boxes there are three buttons:
 In the last two cases, to select a mapping we **MUST** select the CDE name from the `CDE` select box and **NOT** from the `Source Column` select box.
 
 Please note the labels below the buttons:
-- `CDEs mapped` is the number of CDEs that has a mapping from the source 
+
+- `CDEs mapped` is the number of CDEs that has been mapped to one or more source variables.
+- `CDEs not mapped` is the number of CDEs that are not mapped. 
 
 #### Creating a mapping
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
-![create mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_2.png)
+
 
 ![create mapping3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_3.png)
 #### Editing a mapping
