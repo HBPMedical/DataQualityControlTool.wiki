@@ -102,13 +102,19 @@ Please note the labels below the buttons:
 
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
-In the *CDE section* we select the CDE variable that we are going to map. Then, on the *Source Column* section we can select variables from the source schema and by pressing the `plus` button we can add this variable to the expression box.
+In the *CDE section*, we select the CDE variable that we are going to map. Then, on the *Source Column* section we can select variables from the source schema and by pressing the `plus` button we can add this variable to the expression box. Please note how the source column names are represented in the expression box below.
 
 ![source columns section](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_source_column.png)
 
-Below, we can see an example expression involving 3 source columns from the source dateset named 'adni'. 
+Below, we can see an example expression involving 3 source columns from the source dateset named 'adni'. The transformation is a quite simple one. We add the values of the variables `leftventaldc`, `leftaccumensarea` and `rightpallidum` together and divide the sum by 2 and the we subtract the value of the variable `leftgregyrusrectus`.
 
 ![expression example](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_expression1.png)
+
+We can create complicated expressions by inserting functions supported by MIPMap from the *Functions section*.
+
+![create mapping functions](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_functions.png)
+
+
  
 #### Example of creating 1 to 1 mapping with nominal variables
 
@@ -122,7 +128,7 @@ The CDE variable that we are going to map is the DIAG_etiology_1, so we select i
 
 The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example. 
 
-In the Mipmap Function section we can select a function and by clicking at the `plus` button we can insert the function expression into the expression box. 
+In the *Mipmap Function section*, we can select a function and by clicking at the `plus` button we can insert the function expression into the expression box. 
 
 Because we have a mapping between two nominal variables we are going to use the `Category Replacement Function`.
 
