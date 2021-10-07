@@ -98,8 +98,10 @@ Please note the labels below the buttons:
 - `CDEs not mapped` is the number of CDEs that are not mapped. 
 
 #### Creating a mapping
+
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
+![create mapping functions](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_functions.png)
 
 ##### Example of 1 to 1 mapping with nominal variables
 
