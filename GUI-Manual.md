@@ -102,7 +102,11 @@ Please note the labels below the buttons:
 
 
 
-![create mapping3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_3.png)
+![create mapping step1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping.png)
+
+
+![create mapping step2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping2.png)
+
 #### Editing a mapping
 ![edit mapping](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion.png)
 
