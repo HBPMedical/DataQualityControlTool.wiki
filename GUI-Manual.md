@@ -102,8 +102,7 @@ Please note the labels below the buttons:
 
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
-In the *CDE section* we select the CDE variable that we are going to map. Then, on the *Source Column* section we can select variables from the  
-source schema and by pressing the `plus` button we can add this variable to the expression box.
+In the *CDE section* we select the CDE variable that we are going to map. Then, on the *Source Column* section we can select variables from the source schema and by pressing the `plus` button we can add this variable to the expression box.
 
 ![source columns section](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_source_column.png)
 
