@@ -122,13 +122,15 @@ Let's try to create a new mapping between a nominal source variable and a nomina
 
 ![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
-The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example. 
-
-In the *Mipmap Function section*, we can select a function and by clicking at the `plus` button we can insert the function expression into the expression box. 
-
-Because we have a mapping between two nominal variables we are going to use the `Category Replacement Function`.
+The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example.
 
 ![create mapping step1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping.png)
+
+In the text boxs below the variable names, we can see the enumerations of each variable. Because we have a mapping between two nominal variables we are going to use the `Category Replacement Function`.
+
+![create mapping step1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping.png)
+
+First, we select the source variable enumeration (the number **1** in our case) from the left box that we want to replaced, then we **type** in the box `Replace with` the target enumeration. In our example the target enumeration is **Pending_diagnosis**. Then click the `->` button. After that we can proceed with the second enumeration (the number **2**) which is going to be replaced with the target enumeration **Not_applicable**. **Note**, if we want to delete an enumeration replacement, we select it from the right box and then we click on the `<-` button. 
 
 ![create mapping step2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping2.png)
 
