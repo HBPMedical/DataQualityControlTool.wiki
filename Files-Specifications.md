@@ -18,9 +18,11 @@ The **modified** schema of the **Table Schema** JSON object can be found [HERE](
 
 ## Necessary Conventions
 
-!NOTE: the name of the uploaded file should be in the following format: "pathology name"_cdes_"version number".xlsx (e.g. demencia_cdes_v1.xlsx).
-!NOTE: all the columns described below should be present in the uploaded file.
-!NOTE: a template with the appropriate file name and columns can be downloaded from the 'XLSX template'. In order to avoid naming inconsistencies we encourage users to use the provided template and fill-in their data.
+**!NOTE:** the name of the uploaded file should be in the following format: *"pathology name"_cdes_"version number".xlsx* (e.g. demencia_cdes_v1.xlsx).
+
+**!NOTE:** all the columns described below should be present in the uploaded file.
+
+**!NOTE:** a template with the appropriate file name and columns can be downloaded from the 'XLSX template'. In order to avoid naming inconsistencies we encourage users to use the provided template and fill-in their data.
 
 ## DC Excel columns
 
