@@ -59,7 +59,7 @@ If a hospital wants to participate in a MIP Federation of a certain pathology, t
 
 ![step 1 image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_1.png)
 
-First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is the more convenient option. 
+First, we select the target CDE schema (Pathology). This can be loaded from a json file stored in a local disk or can be downloaded from [MIP Data Catalogue API](datacatalogue.mip.ebrains.eu), which is a more convenient option. 
 
 ![step 1b image](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1_step_1b.png)
 
@@ -119,8 +119,6 @@ The `Category Replacement Function` is a special case of function that is used f
 #### Example of creating 1 to 1 mapping with nominal variables
 
 Let's try to create a new mapping between a nominal source variable and a nominal CDE variable. In our example we used as a target schema the Dementia pathology version 5, retrieved from the Data Catalogue. 
-
-![create mapping1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_1.png)
 
 The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example.
 
