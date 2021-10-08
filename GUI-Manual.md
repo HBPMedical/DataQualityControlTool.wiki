@@ -92,6 +92,8 @@ Next to these selection boxes there are three buttons:
 
 In the last two cases, to select a mapping we **MUST** select the CDE name from the `CDE` select box and **NOT** from the `Source Column` select box.
 
+**NOTE** Due to GUI limitations, the scrolling in the mappings boxes by using the mouse wheel **is not synchronized**. For synchronized scrolling, **please use the vertical scrolling bar**.
+
 Please note the labels below the buttons:
 
 - `CDEs mapped` is the number of CDEs that has been mapped to one or more source variables.
@@ -122,7 +124,7 @@ Let's try to create a new mapping between a nominal source variable and a nomina
 
 ![create mapping step1](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping.png)
 
-The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example. In the text boxs below the variable names, we can see the enumerations of each variable. Because we have a mapping between two nominal variables we are going to use the `Category Replacement Function`.
+The CDE variable that we are going to map is the *DIAG_etiology_1*, so we select it from the CDE drop-down box. Then we select the nominal source variable *rs190982_g*. Please note, the mapping between these two variables doesn't not have any scientific point, we have  just picked two nominal variables for the needs of this example. In the text boxes below the variable names, we can see the enumerations of each variable. Because we have a mapping between two nominal variables we are going to use the `Category Replacement Function`.
 
 ![create mapping step2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_new_mapping_nominal_mapping2.png)
 
