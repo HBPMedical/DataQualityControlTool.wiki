@@ -18,7 +18,7 @@ The **modified** schema of the **Table Schema** JSON object can be found [HERE](
 
 ## Necessary Conventions
 
-**!NOTE:** the name of the uploaded file should be in the following format: *"pathology name"_cdes_"version number".xlsx* (e.g. demencia_cdes_v1.xlsx).
+**!NOTE:** the name of the file should be in the following format: *"pathology name"_cdes_"version number".xlsx* (e.g. demencia_cdes_v1.xlsx).
 
 **!NOTE:** all the columns described below should be present in the uploaded file.
 
