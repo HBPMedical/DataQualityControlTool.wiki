@@ -154,18 +154,23 @@ Now, let's say that we want the final value of the CDE will be the result from t
 
  **(rightfofrontaloperculum + cos(rightventaldc)) / 2**
 
-To do so, we select the *cosine* function from `MIPMap Function` and press the `+` button to add the function expression to the `Expression` box. Note, that the expression will be insert in the position that the text cursor currently is. After that, we delete the `x` default argument from the cosine expression and leaving the text cursor inside the parentheses we click on the `+` button at the `Source Column` section which previously selected the *rightventaldc* varialble. 
-
-
+To do so, we select the *cosine* function from `MIPMap Function` and press the `+` button to add the function expression to the `Expression` box. Note, that the expression will be insert in the position that the text cursor currently is. After that, we delete the `x` default argument from the cosine expression. Leave the text cursor inside the parentheses. Then, we click on the `+` button at the `Source Column` section which previously selected the *rightventaldc* varialble. 
 
 ![edit mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_2.png)
 
-
+After making the necerery edits in the `Expression` box, the final MIPMap expression would be like this:
 
 ![edit mapping4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_4.png)
 
+We click the `save` button to save the modified mapping. 
 
 ### Final step - Executing the mapping / Data Transformation 
+
+If we are satisfied with the mappings, we can proceed to the actual data transformation. We select the local folder that we want to save the transformed csv file. **NOTE**, we have to have *WRITE* rights on the selected folder. Then, we click the `Run Mapping Task`button to execute the transformation. 
+
+There is the option to save the mappings to an XML file compatible with the MIPMap format, if the user wants to edit the mappings by using the [MIPMapGUI](https://github.com/aueb-wim/MIPMapGUI) application and execute the data transformation there.
+
+**NOTE** The Data Transformation is done by a dockerized [MIPMap](https://github.com/aueb-wim/MIPMap), a software written in java, on the background.  
 
 ***
 
