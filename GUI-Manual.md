@@ -138,6 +138,10 @@ After creating all the possible enumeration replacements, we can click the `+` b
 
 #### Example of editing an existing mapping
 
+Now, let's edit an existing mapping that was created automatically by the `Suggest CDE correspondences` functionality.
+
+
+
 ![edit mapping](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion.png)
 
 ![edit mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_2.png)
