@@ -29,7 +29,7 @@ For range of values simply state the min and max values with '-' in between. Exa
 8. conceptPath: The variable’s concept path. Example (for ApoE4): /root/genetic/polymorphism/apoe4.
 9. variable_lookup: list of alternative names separated by commas
 10. enum_lookup: list of alternative enumerations in the form {code: actual value} separated by commas. 
-Example: {"F": "Famme"},{"M", "Homme"}
+Example: {"F": "Famme"},{"M", "Homme"}.
 11. domain: The main scientific domain category that the variable belongs to.
 
 # Data Catalogue Excel file
