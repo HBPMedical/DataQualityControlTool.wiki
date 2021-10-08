@@ -48,7 +48,8 @@ In the infer option section, we give the number of rows that the tool will based
 If we choose the Data Catalogue's excel as an output, the tool offers the option of suggesting CDE variables for each column of the incoming dataset. This option is possible, only when a CDE dictionary is provided. This dictionary is an excel file that contains information for all the CDE variables that are included or will be included in the MIP (this dictionary will be available in the Data Catalogue in the near future). The tool calculates a similarity measure for each column based on the column name similarity (80%) and the value range similarity (20%). The similarity measure takes values between 0 and 1. In the field **similarity threshold** we can define the minimum similarity measure between an incoming column and a CDE variable that need to be met in order the tool to suggest that CDE variable as a possible correspondence. The tool stores those CDE suggestions in the excel file in the column named **CDE** and  also stores the corresponding concept path under the column **conceptPath**.
 
 **NOTE** The DQC tool handles the below strings as NAs: 
- '' (empty string)
+
+- '' (empty string)
 - #N/A 
 - #N/A N/A
 - #NA 
@@ -65,6 +66,8 @@ If we choose the Data Catalogue's excel as an output, the tool offers the option
 - n/a
 - nan 
 - null
+
+If we want the DQC tool to handles those values as normal strings we select the 'Only infer empty strings as NAs` box. In that case only the '' (empty string) will be handled as a null value.
 
 ## Data Mapping
 
