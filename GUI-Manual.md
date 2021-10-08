@@ -138,7 +138,7 @@ After creating all the possible enumeration replacements, we can click the `+` b
 
 #### Example of editing an existing mapping
 
-Now, let's edit an existing mapping that was created automatically by the `Suggest CDE correspondences` functionality.
+Now, let's edit an existing mapping that was created automatically by the `Suggest CDE correspondences` functionality. We select the *rightfofrontaloperculum* CDE mapping and we click the `edit` button.
 
 ![selecting mapping to edit](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion0.png)
 
@@ -146,9 +146,21 @@ At the editing window, we observed that the *CDE section* is grey out.
 
 ![edit mapping](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion.png)
 
-![edit mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_2.png)
+At the moment, we observed that only one source variable is participating in the mapping and its value will be assigned to the target CDE unchanged. Let's assume that the final value for the CDE *rightfofrontaloperculum* will be the result of two source variables. To do so, we select the *rightventaldc* variable from the `Source Column` section with out clicking the `+` button.
 
 ![edit mapping3](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_3.png)
+
+Now, let's say that we want the final value of the CDE will be the result from the following formula:
+
+ **(rightfofrontaloperculum + cos(rightventaldc)) / 2**
+
+To do so, we select the *cosine* function from `MIPMap Function` and press the `+` button to add the function expression to the `Expression` box. Note, that the expression will be insert in the position that the text cursor currently is. After that, we delete the `x` default argument from the cosine expression and leaving the text cursor inside the parentheses we click on the `+` button at the `Source Column` section which previously selected the *rightventaldc* varialble. 
+
+
+
+![edit mapping2](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_2.png)
+
+
 
 ![edit mapping4](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion_4.png)
 
