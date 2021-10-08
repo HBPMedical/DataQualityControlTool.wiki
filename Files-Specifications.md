@@ -21,15 +21,16 @@ The spreadsheet **MUST** have the following columns with the same order:
 2. mip_code: The variable’s code.
 3. mip_type: The variable’s type.
 4. mip_values: The variable’s values. It may have an enumeration or a range of values. For enumerations, for every value please provide code and label in brackets.
-Example (for ADNI category): {“AD”,”Alzheimer’s Disease”},{”MCI”,”Mild Cognitive Impairment”},{”CN”,”Cognitively Normal”}
+Example (for ADNI category): {"AD","Alzheimer’s Disease"},{"MCI","Mild Cognitive Impairment"},{"CN","Cognitively Normal"}
 For range of values simply state the min and max values with '-' in between. Example (for MMSE Total scores): 0-30.
 5. unit: The variable’s measurement unit.
 6. description: The variable’s description.
 7. comments: Comments about the variable’s nature.
 8. conceptPath: The variable’s concept path. Example (for ApoE4): /root/genetic/polymorphism/apoe4.
-9. variable_lookup
-10. enum_lookup
-11. domain:
+9. variable_lookup: list of alternative names separated by commas
+10. enum_lookup: list of alternative enumerations in the form {code: actual value} separated by commas. 
+Example: {"F": "Famme"},{"M", "Homme"}
+11. domain: The main scientific domain category that the variable belongs to.
 
 # Data Catalogue Excel file
 
@@ -50,7 +51,7 @@ The spreadsheet **MUST** have the following columns with the same order:
 3. code: The variable’s code.
 4. type: The variable’s type.
 5. values: The variable’s values. It may have an enumeration or a range of values. For enumerations, for every value please provide code and label in brackets.
-Example (for ADNI category): {“AD”,”Alzheimer’s Disease”},{”MCI”,”Mild Cognitive Impairment”},{”CN”,”Cognitively Normal”}
+Example (for ADNI category): {"AD","Alzheimer’s Disease"},{"MCI","Mild Cognitive Impairment"},{"CN","Cognitively Normal"}
 For range of values simply state the min and max values with '-' in between. Example (for MMSE Total scores): 0-30.
 6. unit: The variable’s measurement unit.
 7. canBeNull: Whether the variable is allowed to be null or not: Y/N.
