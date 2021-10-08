@@ -22,7 +22,7 @@ The **modified** schema of the **Table Schema** JSON object can be found [HERE](
 
 **!NOTE:** all the columns described below should be present in the uploaded file.
 
-**!NOTE:** a template with the appropriate file name and columns can be downloaded from the 'XLSX template'. In order to avoid naming inconsistencies we encourage users to use the provided template and fill-in their data.
+**!NOTE:** a template with the appropriate file name and columns is available [here](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/dementia_cdes_v1.xlsx). In order to avoid naming inconsistencies we encourage users to use the provided template and fill-in their data.
 
 ## DC Excel columns
 
