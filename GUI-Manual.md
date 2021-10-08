@@ -140,7 +140,9 @@ After creating all the possible enumeration replacements, we can click the `+` b
 
 Now, let's edit an existing mapping that was created automatically by the `Suggest CDE correspondences` functionality.
 
+![selecting mapping to edit](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion0.png)
 
+At the editing window, we observed that the *CDE section* is grey out. 
 
 ![edit mapping](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_window_edit_suggestion.png)
 
